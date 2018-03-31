@@ -22,5 +22,17 @@ contains `Name` `Value` for name-value attribute
 ## Writeable
 contains primative value that can read/write into/from string format
 
+
+
+## Packer
+Human readable string writer
+`IndentString` to set string use for indent default is tab
+`IgnoreWhitespace` Ignore Whitespace generate by packer
+
+## Unpacker
+Human readable string reader
+if exception throw
+see
+`LineCount` `CollumCount` for current position in your string
 # Note
 Default value is `null` use carefully
